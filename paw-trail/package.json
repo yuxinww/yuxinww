@@ -1,0 +1,11 @@
+{
+  "name": "yuxinww-paw-trail",
+  "private": true,
+  "scripts": {
+    "test": "node --test *.test.js",
+    "render": "bash render.sh"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
